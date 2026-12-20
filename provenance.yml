@@ -11,9 +11,6 @@ artifacts:
   ai-preferences/bloomberg-ai-preferences.yml:
     method: harvested
     evidence: declared in the artifact
-  asyncapi/bloomberg-market-data-asyncapi.yml:
-    method: derived
-    evidence: declared in the artifact
   authentication/bloomberg-authentication.yml:
     method: searched
     evidence: declared in the artifact
@@ -29,72 +26,6 @@ artifacts:
   changelog/bloomberg-changelog.yml:
     method: searched
     evidence: declared in the artifact
-  collections/bloomberg-field-discovery-api.opencollection.json:
-    method: derived
-    evidence: openapi/bloomberg-field-discovery-api
-  collections/bloomberg-field-discovery-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-field-discovery-api
-  collections/bloomberg-historical-data-api.opencollection.json:
-    method: derived
-    evidence: openapi/bloomberg-historical-data-api
-  collections/bloomberg-historical-data-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-historical-data-api
-  collections/bloomberg-intraday-bars-api.opencollection.json:
-    method: derived
-    evidence: openapi/bloomberg-intraday-bars-api
-  collections/bloomberg-intraday-bars-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-intraday-bars-api
-  collections/bloomberg-intraday-ticks-api.opencollection.json:
-    method: derived
-    evidence: openapi/bloomberg-intraday-ticks-api
-  collections/bloomberg-intraday-ticks-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-intraday-ticks-api
-  collections/bloomberg-real-time-bars-api.opencollection.json:
-    method: derived
-    evidence: openapi/bloomberg-real-time-bars-api
-  collections/bloomberg-real-time-bars-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-real-time-bars-api
-  collections/bloomberg-real-time-market-data-api.opencollection.json:
-    method: derived
-    evidence: openapi/bloomberg-real-time-market-data-api
-  collections/bloomberg-real-time-market-data-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-real-time-market-data-api
-  collections/bloomberg-reference-data-api.opencollection.json:
-    method: derived
-    evidence: openapi/bloomberg-reference-data-api
-  collections/bloomberg-reference-data-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-reference-data-api
-  collections/bloomberg-request-response-api.opencollection.json:
-    method: unknown
-    evidence: no authorship recorded
-  collections/bloomberg-request-response-api.postman_collection.json:
-    method: unknown
-    evidence: no authorship recorded
-  collections/bloomberg-subscriptions-api.opencollection.json:
-    method: unknown
-    evidence: no authorship recorded
-  collections/bloomberg-subscriptions-api.postman_collection.json:
-    method: unknown
-    evidence: no authorship recorded
-  collections/bloomberg-vwap-api.opencollection.json:
-    method: derived
-    evidence: openapi/bloomberg-vwap-api
-  collections/bloomberg-vwap-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-vwap-api
-  collections/blpapi-core.opencollection.json:
-    method: unknown
-    evidence: no authorship recorded
-  collections/blpapi-core.postman_collection.json:
-    method: unknown
-    evidence: no authorship recorded
   conformance/bloomberg-conformance.yml:
     method: searched
     evidence: declared in the artifact
@@ -147,6 +78,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-12-04.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
     method: unknown
     evidence: no authorship recorded
   hosts/bloomberg-hosts.yml:
@@ -219,6 +153,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -299,6 +236,9 @@ artifacts:
   kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/bloomberg-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -308,67 +248,6 @@ artifacts:
   marketplaces/bloomberg-marketplaces.yml:
     method: searched
     evidence: declared in the artifact
-  mcp/bloomberg-mcp.yml:
-    method: derived
-    evidence: declared in the artifact
-  openapi/_original/blpapi-core.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
-  openapi/bloomberg-field-discovery-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/bloomberg-historical-data-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/bloomberg-intraday-bars-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/bloomberg-intraday-ticks-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/bloomberg-real-time-bars-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/bloomberg-real-time-market-data-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/bloomberg-reference-data-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/bloomberg-vwap-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  overlays/bloomberg-field-discovery-api-overlay.yaml:
-    method: derived
-    evidence: an API Evangelist overlay (title) over the provider's contract
-  overlays/bloomberg-historical-data-api-overlay.yaml:
-    method: derived
-    evidence: an API Evangelist overlay (title) over the provider's contract
-  overlays/bloomberg-intraday-bars-api-overlay.yaml:
-    method: derived
-    evidence: an API Evangelist overlay (title) over the provider's contract
-  overlays/bloomberg-intraday-ticks-api-overlay.yaml:
-    method: derived
-    evidence: an API Evangelist overlay (title) over the provider's contract
-  overlays/bloomberg-real-time-bars-api-overlay.yaml:
-    method: derived
-    evidence: an API Evangelist overlay (title) over the provider's contract
-  overlays/bloomberg-real-time-market-data-api-overlay.yaml:
-    method: derived
-    evidence: an API Evangelist overlay (title) over the provider's contract
-  overlays/bloomberg-reference-data-api-overlay.yaml:
-    method: derived
-    evidence: an API Evangelist overlay (title) over the provider's contract
-  overlays/bloomberg-request-response-api-overlay.yaml:
-    method: derived
-    evidence: an API Evangelist overlay (title) over the provider's contract
-  overlays/bloomberg-subscriptions-api-overlay.yaml:
-    method: derived
-    evidence: an API Evangelist overlay (title) over the provider's contract
-  overlays/bloomberg-vwap-api-overlay.yaml:
-    method: derived
-    evidence: an API Evangelist overlay (title) over the provider's contract
   packages/bloomberg-packages.yml:
     method: searched
     evidence: declared in the artifact
@@ -378,36 +257,6 @@ artifacts:
   plans/bloomberg-plans-pricing.yml:
     method: generated
     evidence: declared in the artifact
-  postman/bloomberg-field-discovery-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-field-discovery-api
-  postman/bloomberg-historical-data-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-historical-data-api
-  postman/bloomberg-intraday-bars-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-intraday-bars-api
-  postman/bloomberg-intraday-ticks-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-intraday-ticks-api
-  postman/bloomberg-real-time-bars-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-real-time-bars-api
-  postman/bloomberg-real-time-market-data-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-real-time-market-data-api
-  postman/bloomberg-reference-data-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-reference-data-api
-  postman/bloomberg-request-response-api.postman_collection.json:
-    method: unknown
-    evidence: no authorship recorded
-  postman/bloomberg-subscriptions-api.postman_collection.json:
-    method: unknown
-    evidence: no authorship recorded
-  postman/bloomberg-vwap-api.postman_collection.json:
-    method: derived
-    evidence: openapi/bloomberg-vwap-api
   rate-limits/bloomberg-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
@@ -428,18 +277,6 @@ artifacts:
     evidence: no authorship recorded
   security/bloomberg-vulnerability-disclosure.yml:
     method: searched
-    evidence: declared in the artifact
-  skills/_index.yml:
-    method: generated
-    evidence: declared in the artifact
-  skills/bloomberg-historical-analysis.md:
-    method: generated
-    evidence: declared in the artifact
-  skills/bloomberg-market-data-stream.md:
-    method: generated
-    evidence: declared in the artifact
-  skills/bloomberg-reference-data-snapshot.md:
-    method: generated
     evidence: declared in the artifact
   terms/bloomberg-terms-of-service.yml:
     method: harvested
